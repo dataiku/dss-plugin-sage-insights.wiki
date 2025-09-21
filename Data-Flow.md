@@ -1,9 +1,9 @@
 # Entities / Layers
 
 ## Distributed Dataiku Designer Nodes
-- Each has a **WORKER project**
+- Each Dataiku Designer Node has a **WORKER project**
 - Runs scheduled **scenarios**
-- Scenarios call a **Macro** → gather **audit logs** + **API data**
+- Scenarios call a **Macro** → which gathers **audit logs** + **API data**
 - Pushes results → **Central Designer Node**
 
 ## Central Dataiku Designer Node
@@ -11,10 +11,10 @@
 - Contains **BLOB storage: Partitioned Data**
 - Organized as `Category/Module/DATETIME/data.parquet`
 
-## Transformation Scenarios (within Sage Insight)
-- Macro transforms **Partitioned Data**
+## Transformation Scenarios (within Sage Insight Dashboard Project)
+- Scenarios call a **Macro** → which transforms **Partitioned Data**
 - Produces **Base Data** (latest snapshot / rolling calculation)
-- Saved in another BLOB folder: **BASE DATA**
+- Saved in a second BLOB folder: **BASE DATA**
 
 ## Streamlit Layer
 - Reads **BASE DATA**
