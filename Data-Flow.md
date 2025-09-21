@@ -26,4 +26,5 @@
 - Generates **Metrics + Graphs**
 
 
-![<img src="dataflow_swimlane_annotated.svg" width="1000">](https://github.com/user-attachments/assets/2bfee557-bf41-471a-ad6b-36ec7c0f2f32)
+
+[!dataflow_swimlane_annotated](https://github.com/user-attachments/assets/0c7745dc-7875-4633-baab-e1aa74d7fcf9)
